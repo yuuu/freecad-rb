@@ -1,0 +1,9 @@
+/.bundle/
+/pkg/
+/Gemfile.lock
+*.FCStd
+*.FCBak
+*.stl
+/tmp/
+/lib/freecad/*.so
+/lib/freecad/*.bundle
